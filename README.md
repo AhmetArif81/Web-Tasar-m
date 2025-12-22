@@ -1,24 +1,24 @@
-# 🛡️ Web_Proje_Kimura_Coding
+# 🎮 Web_Proje_Kimura_Coding
 
 <div align="center">
   
-  # 🚫 SANAL BAHİS VE KUMAR BAĞIMLILIĞI İLE MÜCADELE
-  ### "Bağımlılığa Değil, Geleceğine Yatırım Yap"
+  # 🕹️ OYUN BAĞIMLILIĞI VE DİJİTAL DENGE
+  ### "Kontrol Sende Olsun, Oyunun Esiri Olma"
   
-  ![Ders](https://img.shields.io/badge/Ders-Web%20Tasar%C4%B1m-blue?style=for-the-badge&logo=visual-studio-code)
-  ![Grup](https://img.shields.io/badge/Grup-KIMURA%20CODING-black?style=for-the-badge)
-  ![Durum](https://img.shields.io/badge/A%C5%9Fama-HTML%20Yap%C4%B1land%C4%B1rma-orange?style=for-the-badge)
+  ![Teknoloji](https://img.shields.io/badge/Platform-Web%20Development-8E44AD?style=for-the-badge&logo=visual-studio-code)
+  ![Grup](https://img.shields.io/badge/Team-KIMURA%20CODING-2ECC71?style=for-the-badge)
+  ![Konu](https://img.shields.io/badge/Konu-Oyun%20Ba%C4%9F%C4%B1ml%C4%B1l%C4%B1%C4%9F%C4%B1-3498DB?style=for-the-badge)
+  ![Durum](https://img.shields.io/badge/A%C5%9Fama-Geli%C5%9Ftirme-F1C40F?style=for-the-badge)
 
   <br>
 
-  *Bu çalışma, Kimura Coding ekibi tarafından üniversite öğrencilerini sanal bahis risklerine karşı bilgilendirmek ve dijital farkındalık yaratmak amacıyla geliştirilmiştir.*
+  *Bu proje, dijital oyun dünyasının aşırı kullanımından kaynaklanan bağımlılık risklerine dikkat çekmek ve üniversite öğrencilerine sağlıklı oyun alışkanlıkları kazandırmak amacıyla **Kimura Coding** ekibi tarafından hazırlanmıştır.*
 
 </div>
 
 ---
 
-## 👥 Ekip Üyeleri (Kimura Coding)
-Proje sürecinde görev alan ekip arkadaşlarımız:
+## 👥 Proje Geliştirme Ekibi
 * **Ahmet Arif İpek**
 * **Duygu Taktakoğlu**
 * **Ebru Ateş**
@@ -26,43 +26,39 @@ Proje sürecinde görev alan ekip arkadaşlarımız:
 
 ---
 
-## 📅 Proje Gelişim Takvimi
-Görselde belirtilen resmi takvime göre ilerleme durumumuz:
+## 📅 Çalışma Takvimi (Roadmap)
+Projemiz, akademik takvimdeki teslim tarihlerine göre planlanmıştır:
 
-| Tarih | Hedeflenen Çalışma | Durum |
+| Tarih | Planlanan Faaliyet | Durum |
 | :--- | :--- | :---: |
-| **2 Aralık** | Taslak çizimler, prototip ve klasör erişim izni (fatihozdinc@gmail.com). | ✅ |
-| **9 Aralık** | Sayfa içeriklerinin ve tüm HTML metinlerinin hazırlanması. | ✅ |
-| **23 Aralık** | CSS ve JS entegrasyonu ile görsel tamamlanma süreci. | ⏳ |
-| **30 Aralık** | Projenin sınıfta sunumu ve demosu. | 📅 |
-| **Final** | Geri bildirim sonrası son hal ve rapor teslimi. | 🏁 |
+| **2 Aralık** | Prototip çizimleri ve klasör yetkilendirme (fatihozdinc@gmail.com). | ✅ |
+| **9 Aralık** | Tüm sayfa içerikleri ve HTML metin yapısının oluşturulması. | ✅ |
+| **23 Aralık** | Görselleştirme (CSS) ve etkileşim (JS) çalışmalarının tamamlanması. | ⏳ |
+| **30 Aralık** | Hazırlanan sitenin sınıfta sunumu. | 📅 |
+| **Final** | Geri bildirimlere göre son düzenlemeler ve rapor teslimi. | 🏁 |
 
 ---
 
-## 📂 Dosya Hiyerarşisi
-Proje dizinimizdeki dosyaların işlevleri aşağıda belirtilmiştir:
+## 📂 Dosya Yapısı ve Sayfa Rehberi
+Proje klasöründeki dosyaların kullanım amaçları:
 
-* 🏠 **`index.html`**: Karşılama ekranı ve genel bakış.
-* ⚠️ **`sorunlar.html`**: Bağımlılığın yarattığı temel problemler.
-* 🛡️ **`cozumler.html`**: Kurtulma yöntemleri ve rehberlik.
-* 🎓 **`universitede_durum.html`**: Akademik hayata olan etkiler.
-* 🎯 **`hedef.html`**: Projenin vizyonu ve ulaşmak istediği amaçlar.
-* 👤 **`hazirlayan.html`**: Geliştirici ekip (Kimura Coding) bilgileri.
-* 🎨 **`style.css`**: Görsel tasarım kodları.
-* 📁 **`/fotolar`**: Sitede kullanılan medya dosyaları.
+* 🏠 **`index.html`**: Oyun bağımlılığına genel bakış ve giriş.
+* ⚠️ **`sorunlar.html`**: Aşırı oyun oynamanın fiziksel ve psikolojik etkileri.
+* 🛡️ **`cozumler.html`**: Dijital detoks ve zaman yönetimi önerileri.
+* 🎓 **`universitede_durum.html`**: Oyun tutkusunun ders ve sosyal hayat üzerindeki dengesi.
+* 🎯 **`hedef.html`**: Bilinçli oyuncu topluluğu oluşturma vizyonumuz.
+* 👤 **`hazirlayan.html`**: Kimura Coding ekibinin tanıtımı.
+* 🎨 **`style.css`**: Sayfanın modern arayüz tasarımı.
+* 🖼️ **`/fotolar`**: Görsel içerikler ve ikonlar.
 
 ---
 
-## 🛠️ Kullanılan Teknolojiler
-* **HTML5:** Sayfa içerik iskeleti.
-* **CSS3:** Sayfa düzeni ve estetik (Süreçte).
-* **Markdown:** Proje dokümantasyonu.
+## 🚀 Proje Hakkında Kısa Notlar
+Bu platformda sadece bağımlılığın zararlarını değil, aynı zamanda **"Oyun-Yaşam Dengesi"**nin nasıl kurulabileceğini teknik verilerle anlatıyoruz. Sayfalar arası geçişlerde kullanılan buton yapıları ve responsive tasarım, her cihazdan erişimi kolaylaştırmayı hedefler.
 
 ---
 <div align="center">
   
-  **© 2025 KIMURA CODING**
-  <br>
-  *"Sanal Bahis Kaybettirir, Bilgi Kazandırır."*
+  **© 2025 KIMURA CODING** *"Level Atla Ama Hayatı Iskalanma!"*
 
 </div>
